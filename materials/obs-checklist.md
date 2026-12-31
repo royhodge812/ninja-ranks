@@ -1,0 +1,1 @@
+OBS private test ASAP: Midnight splat intro, stream-safe on, role labels only, mic who do you trust, scene ADV204, curriculum splat lab, evidence log. No names/IPs/keys on screen. Record private first, Roy confirms, then public decision.
